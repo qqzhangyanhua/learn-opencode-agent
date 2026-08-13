@@ -261,6 +261,7 @@ export default withMermaid(defineConfig({
           { text: 'Claude Code 架构思维', link: '/claude-code/' },
           { text: 'Claude Code 源码业务流', link: '/new-claude/' },
           { text: 'Hermes Agent 拆解', link: '/hermes-agent/' },
+          { text: 'DeepSeek Harness 拆解', link: '/deepseek-harness/' },
           { text: '从零设计企业 Agent', link: '/enterprise-agent/' },
         ],
       },
@@ -421,6 +422,58 @@ export default withMermaid(defineConfig({
             { text: '附录 U：Plugin Hook 注入边界', link: '/hermes-agent/附录U-Plugin-Hook注入边界专章-Hermes为什么不开放system-prompt给插件随便改' },
             { text: '附录 AC：Skill 与 Plugin 加载', link: '/hermes-agent/附录AC-Skill与Plugin加载专章-Hermes怎么把可扩展能力接进运行时而不是简单读目录拼提示词' },
             { text: '附录 Z：Gateway Agent Cache', link: '/hermes-agent/附录Z-Gateway-Agent-Cache专章-Hermes为什么在消息平台里宁可缓存整颗AIAgent也不愿每条消息重建一次运行时' },
+          ]
+        },
+      ],
+      '/deepseek-harness/': [
+        { text: '← 返回首页', link: '/' },
+        { text: '课程介绍', link: '/deepseek-harness/' },
+        {
+          text: '坐标系',
+          collapsed: false,
+          items: [
+            { text: '第1章：这不是又一个 Agent 框架', link: '/deepseek-harness/00-这不是又一个Agent框架' },
+            { text: '第2章：五分钟仓库地图', link: '/deepseek-harness/01-五分钟仓库地图' },
+          ]
+        },
+        {
+          text: '插件与循环',
+          collapsed: false,
+          items: [
+            { text: '第3章：核心必须消失', link: '/deepseek-harness/02-核心必须消失' },
+            { text: '第4章：Agent 是接口，循环是实现', link: '/deepseek-harness/03-Agent是接口循环是实现' },
+            { text: '第5章：一次 turn 是怎么跑完的', link: '/deepseek-harness/04-一次turn是怎么跑完的' },
+          ]
+        },
+        {
+          text: '日志与能力',
+          collapsed: false,
+          items: [
+            { text: '第6章：模型看见的必须能从日志重建', link: '/deepseek-harness/05-模型看见的必须能从日志重建' },
+            { text: '第7章：能力不是一个函数', link: '/deepseek-harness/06-能力不是一个函数' },
+            { text: '第8章：工具系统才是工程地基', link: '/deepseek-harness/07-工具系统才是工程地基' },
+          ]
+        },
+        {
+          text: '世界与产品',
+          collapsed: false,
+          items: [
+            { text: '第9章：每个 Agent 自己的世界', link: '/deepseek-harness/08-每个Agent自己的世界' },
+            { text: '第10章：组合发生在启动时', link: '/deepseek-harness/09-组合发生在启动时' },
+            { text: '第11章：人机协作不在循环里', link: '/deepseek-harness/10-人机协作不在循环里' },
+            { text: '第12章：先抄这五层', link: '/deepseek-harness/11-先抄这五层' },
+          ]
+        },
+        {
+          text: '附录',
+          collapsed: true,
+          items: [
+            { text: '附录 A：压缩与请求重建', link: '/deepseek-harness/附录A-压缩与请求重建' },
+            { text: '附录 B：持久化与 surface', link: '/deepseek-harness/附录B-持久化与surface' },
+            { text: '附录 C：子代理与委托', link: '/deepseek-harness/附录C-子代理与委托' },
+            { text: '附录 D：Web 只消费会话事件', link: '/deepseek-harness/附录D-Web只消费会话事件' },
+            { text: '附录 E：运行时不变量', link: '/deepseek-harness/附录E-运行时不变量' },
+            { text: '附录 F：四种模式，一份预设', link: '/deepseek-harness/附录F-四种模式一份预设' },
           ]
         },
       ],

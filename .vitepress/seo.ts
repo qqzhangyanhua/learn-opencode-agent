@@ -102,6 +102,7 @@ const SECTION_LABELS: Record<string, { name: string; path: string }> = {
   intermediate: { name: '中级篇', path: '/intermediate/' },
   'claude-code': { name: 'Claude Code 架构思维', path: '/claude-code/' },
   'hermes-agent': { name: 'Hermes Agent 拆解', path: '/hermes-agent/' },
+  'deepseek-harness': { name: 'DeepSeek Harness 拆解', path: '/deepseek-harness/' },
   'new-claude': { name: 'Claude Code 源码业务流', path: '/new-claude/' },
   'enterprise-agent': { name: '从零设计企业 Agent', path: '/enterprise-agent/' },
   'agent-selection': { name: '智能体选型', path: '/agent-selection/' },

@@ -44,6 +44,7 @@ const seriesLinks = [
   { href: '/claude-code/', title: 'Claude Code 架构思维', desc: '从源码视角理解 Claude Code 的设计决策' },
   { href: '/new-claude/', title: 'Claude Code 源码业务流', desc: '逐层拆解核心业务链路与执行流' },
   { href: '/hermes-agent/', title: 'Hermes Agent 拆解', desc: '真实商业 Agent 产品的工程实现分析' },
+  { href: '/deepseek-harness/', title: 'DeepSeek Harness 拆解', desc: '可替换能力边界、事件日志与启动时组合' },
   { href: '/enterprise-agent/', title: '从零设计企业 Agent', desc: '以 IMS Copilot 为主线拆解企业 Agent 落地路径' },
 ]
 </script>
@@ -70,7 +71,7 @@ const seriesLinks = [
 
 .explore-grid-3 {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 14px;
 }
 

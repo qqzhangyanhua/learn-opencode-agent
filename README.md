@@ -4,7 +4,7 @@
 
 核心目标：
 
-- 用固定源码快照拆解 OpenCode、Claude Code、Hermes Agent 等真实 Agent 系统
+- 用固定源码快照拆解 OpenCode、Claude Code、Hermes Agent、DeepSeek Harness 等真实 Agent 系统
 - 用 TypeScript 实践项目串起工具调用、记忆、RAG、规划、多 Agent、评估与部署
 - 用动画实验室把 Agent 运行闭环、上下文、工具边界、测试修复等机制可视化
 - 用智能体选型专区把 Agent Framework、RAG、搜索、模型、工具、权限、观测和成本预算收束成工程决策
@@ -26,6 +26,7 @@
 | Claude Code 架构思维 | `/claude-code/` | 从架构视角理解 Agent 工程判断 |
 | Claude Code 源码业务流 | `/new-claude/` | 从业务链路还原 Claude Code 执行流 |
 | Hermes Agent 拆解 | `/hermes-agent/` | 商业 Agent 产品工程拆解 |
+| DeepSeek Harness 拆解 | `/deepseek-harness/` | 可替换能力边界、事件日志与启动时组合 |
 | 从零设计企业 Agent | `/enterprise-agent/` | 以 IMS AI Copilot 为主线的企业 Agent 落地专栏 |
 
 ## 内容结构
@@ -41,6 +42,7 @@
 | Claude Code 架构思维 | `docs/claude-code/` | 20 章架构判断框架 |
 | Claude Code 源码业务流 | `docs/new-claude/` | 4 卷 14 章 + 附录 |
 | Hermes Agent 拆解 | `docs/hermes-agent/` | 主干章节 + A-Z 附录 |
+| DeepSeek Harness 拆解 | `docs/deepseek-harness/` | 12 章主干 + A-E 附录 |
 | 企业 Agent 专栏 | `docs/enterprise-agent/` | 18 章理论主线 + 落地工具包 |
 
 ## 本地开发
@@ -102,6 +104,7 @@ bun run build:strict
 │   ├── claude-code/             # Claude Code 架构思维
 │   ├── new-claude/              # Claude Code 源码业务流
 │   ├── hermes-agent/            # Hermes Agent 拆解
+│   ├── deepseek-harness/        # DeepSeek Harness 拆解
 │   ├── enterprise-agent/        # 企业 Agent 专栏
 │   ├── superpowers/             # Superpowers 相关计划与规范
 │   ├── 00-what-is-ai-agent/ ... # OpenCode 主线章节

@@ -40,6 +40,12 @@ const series = [
     href: '/hermes-agent/',
   },
   {
+    label: 'Harness 源码拆解',
+    title: 'DeepSeek Harness 拆解',
+    desc: '插件、事件日志、能力 seam 与启动时组合：为什么循环必须变穷',
+    href: '/deepseek-harness/',
+  },
+  {
     label: '企业 Agent 实战',
     title: '从零设计企业 Agent',
     desc: '以 IMS AI Copilot 为主线，拆解企业 Agent 的约束、能力与生产化',
@@ -65,7 +71,7 @@ const series = [
 
 .series-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 14px;
 }
 

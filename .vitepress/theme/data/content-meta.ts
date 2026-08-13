@@ -1,5 +1,5 @@
 export type ContentType = 'theory' | 'practice' | 'intermediate' | 'support'
-export type ContentSeries = 'book' | 'practice' | 'intermediate' | 'support' | 'claude-code' | 'hermes-agent'
+export type ContentSeries = 'book' | 'practice' | 'intermediate' | 'support' | 'claude-code' | 'hermes-agent' | 'deepseek-harness'
 export type LearningDifficulty = 'beginner' | 'intermediate' | 'advanced'
 export type EntryMode = 'read-first' | 'build-first' | 'bridge'
 export type SectionId = 'theory' | 'practice' | 'intermediate'
@@ -13,7 +13,8 @@ export const CONTENT_SERIES = [
   'intermediate',
   'support',
   'claude-code',
-  'hermes-agent'
+  'hermes-agent',
+  'deepseek-harness'
 ] as const satisfies readonly ContentSeries[]
 export const LEARNING_DIFFICULTIES = ['beginner', 'intermediate', 'advanced'] as const satisfies readonly LearningDifficulty[]
 export const ENTRY_MODES = ['read-first', 'build-first', 'bridge'] as const satisfies readonly EntryMode[]

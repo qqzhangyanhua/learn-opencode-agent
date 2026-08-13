@@ -32,6 +32,7 @@ description: "全书阅读地图：推荐顺序、章节关系与三条主线对
 - [进入中级篇](/intermediate/) - 当你已经做过基础闭环并开始关心工程问题
 - [智能体选型](/agent-selection/) - 如果你正在判断 Agent 框架、LangGraph、RAG 和搜索工具
 - [企业 Agent 落地线](/enterprise-agent/) - 如果你想把 Agent 从 Demo 推到企业内部真实系统
+- [DeepSeek Harness 拆解](/deepseek-harness/) - 如果你想看一套把循环、工具、会话和产品形态拆开的真实 harness
 
 ## 核心概念快速定位
 
@@ -245,6 +246,25 @@ Agent 的核心执行流程：
 7. [设计检查表](/enterprise-agent/design-checklist)
 
 这条线的目标，是把“能演示的 Agent”推进到“能进入企业系统边界内运行的 Agent”。
+
+### 路线 G：从最小循环走向可替换 Harness
+
+适合：
+
+- 已经写过最小 Agent 循环，想看循环为什么必须变穷
+- 关心事件日志、能力 seam、插件可逆注册和启动时组合
+- 希望对照 Hermes / OpenCode 看另一套真实 runtime 拆法
+
+建议顺序：
+
+1. [DeepSeek Harness 拆解：课程介绍](/deepseek-harness/)
+2. [第1章：这不是又一个 Agent 框架](/deepseek-harness/00-这不是又一个Agent框架)
+3. [第2章：五分钟仓库地图](/deepseek-harness/01-五分钟仓库地图)
+4. [第6章：模型看见的必须能从日志重建](/deepseek-harness/05-模型看见的必须能从日志重建)
+5. [第7章：能力不是一个函数](/deepseek-harness/06-能力不是一个函数)
+6. [第12章：先抄这五层](/deepseek-harness/11-先抄这五层)
+
+这条线的目标，是看懂“可替换的能力边界”，而不是再抄一个 while 循环。
 
 ## 章节依赖关系
 
