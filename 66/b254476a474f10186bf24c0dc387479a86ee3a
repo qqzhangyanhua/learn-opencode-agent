@@ -1,0 +1,73 @@
+.vitepress/config.mts
+  s_fb51537e745925::t_5a0a0842ccd83e 264,428-479
+.vitepress/seo.ts
+  s_fb51537e745925::t_52ba3b642c71fb 105
+.vitepress/theme/components/HomeExploreLinks.vue
+  s_fb51537e745925::t_0296554c0deb3f 47,74
+.vitepress/theme/components/HomeSeriesStrip.vue
+  s_fb51537e745925::t_dfd877a3750eda 42-47,74
+.vitepress/theme/data/content-meta.ts
+  s_fb51537e745925::t_66c9e170eb71d2 2,16-17
+CLAUDE.md
+  s_fb51537e745925::t_ca432184882859 98,107,175
+README.md
+  s_fb51537e745925::t_25367a5a72099f 7,29,45,107
+docs/deepseek-harness/00-这不是又一个Agent框架.md
+  s_fb51537e745925::t_2a52a4b9036358 1-160
+docs/deepseek-harness/01-五分钟仓库地图.md
+  s_fb51537e745925::t_2eb10ae44c2df9 1-159
+docs/deepseek-harness/02-核心必须消失.md
+  s_fb51537e745925::t_ee2b146efb5f9d 1-107
+docs/deepseek-harness/03-Agent是接口循环是实现.md
+  s_fb51537e745925::t_4d38c12e7bb3db 1-125
+docs/deepseek-harness/04-一次turn是怎么跑完的.md
+  s_fb51537e745925::t_267c81363ff14e 1-150
+docs/deepseek-harness/05-模型看见的必须能从日志重建.md
+  s_fb51537e745925::t_d8476683c37bab 1-125
+docs/deepseek-harness/06-能力不是一个函数.md
+  s_fb51537e745925::t_f6782ccf610c16 1-101
+docs/deepseek-harness/07-工具系统才是工程地基.md
+  s_fb51537e745925::t_f77019259f9b73 1-100
+docs/deepseek-harness/08-每个Agent自己的世界.md
+  s_fb51537e745925::t_25f06cb700f883 1-126
+docs/deepseek-harness/09-组合发生在启动时.md
+  s_fb51537e745925::t_ffe1835a84186e 1-116
+docs/deepseek-harness/10-人机协作不在循环里.md
+  s_fb51537e745925::t_eb1c369898ab83 1-109
+docs/deepseek-harness/11-先抄这五层.md
+  s_fb51537e745925::t_a633e2e4878510 1-125
+docs/deepseek-harness/index.md
+  s_fb51537e745925::t_52370103c2e287 1-124
+docs/deepseek-harness/附录A-压缩与请求重建.md
+  s_fb51537e745925::t_75bb5d5fa0fc8c 1-104
+docs/deepseek-harness/附录B-持久化与surface.md
+  s_fb51537e745925::t_8646ec5a617ec3 1-117
+docs/deepseek-harness/附录C-子代理与委托.md
+  s_fb51537e745925::t_3a8cdc0dc9dc89 1-109
+docs/deepseek-harness/附录D-Web只消费会话事件.md
+  s_fb51537e745925::t_eed56ae027975a 1-80
+docs/deepseek-harness/附录E-运行时不变量.md
+  s_fb51537e745925::t_99845ed68539f2 1-115
+docs/deepseek-harness/附录F-四种模式一份预设.md
+  s_fb51537e745925::t_127a5ce0128137 1-99
+docs/hermes-agent/index.md
+  s_fb51537e745925::t_c39897632acd17 23,53
+docs/reading-map.md
+  s_fb51537e745925::t_c8746c736e7ada 35,250-268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "66b254476a474f10186bf24c0dc387479a86ee3a",
+  "prompts": {},
+  "sessions": {
+    "s_fb51537e745925": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "3bb0c645-ef46-4764-87d9-f6dd7366e77c",
+        "model": "unknown"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    }
+  }
+}
