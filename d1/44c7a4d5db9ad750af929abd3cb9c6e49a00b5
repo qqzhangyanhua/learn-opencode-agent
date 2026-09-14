@@ -1,0 +1,198 @@
+README.md
+  s_a8307333930c46::t_50a896dfc879d9 30
+  s_a8307333930c46::t_81f8e5eaf713e7 47
+  s_e264f521bd700c::t_f8337573456e2a 110
+docs/codex/D5-Subagents.md
+  s_e264f521bd700c::t_b78030e15f18a1 82-83
+  s_e264f521bd700c::t_4ca39b72078251 1-81,84-123
+.vitepress/seo.ts
+  s_a8307333930c46::t_0fb07551cfbd87 106
+docs/codex/B7-一枪采样与指令栈.md
+  s_e264f521bd700c::t_1cbd36a365e4ca 1-113
+docs/codex/E10-TUI-slash命令总表.md
+  s_e264f521bd700c::t_1cbd36a365e4ca 1-100
+docs/codex/A1-产品家族.md
+  s_e4da6d22e77178::t_af91b72f1723d4 29
+  s_e4da6d22e77178::t_fcddea055dc147 10-14
+  s_e4da6d22e77178::t_cd9b6715045419 111
+  s_e4da6d22e77178::t_8ebcb260218a6d 7-9
+  s_e4da6d22e77178::t_90d59adb0fa00f 15-17,26-28
+  s_e4da6d22e77178::t_d1b207f8f28c20 30-32,108-110
+  s_a8307333930c46::t_d9085f05a70d30 1-6,18-25,33-107
+CLAUDE.md
+  s_e264f521bd700c::t_f1fa2c59293097 99,108,176
+docs/codex/F2-可抄清单与反模式.md
+  s_e264f521bd700c::t_1cbd36a365e4ca 1-62
+scripts/check-codex-book.mjs
+  s_a2e7f2c66d1a46::t_ae589598461398 2-11,13-14,17-20,23-31,35-45
+  s_a2e7f2c66d1a46::t_632ca78109dcf5 1,32-34
+  s_a2e7f2c66d1a46::t_be3e414f6b7c00 12,15-16,21-22,46
+docs/deepseek-harness/index.md
+  s_e264f521bd700c::t_dd080cf9efc2be 55
+.vitepress/theme/components/HomeSeriesStrip.vue
+  s_a8307333930c46::t_06c46626294581 49-53
+  s_a8307333930c46::t_847378744370dc 48
+docs/00-what-is-ai-agent/index.md
+  s_e264f521bd700c::t_265da9b9c71bf0 58
+.vitepress/theme/components/HomeExploreLinks.vue
+  s_a8307333930c46::t_a7cf0ee63c2ab3 48
+docs/codex/A0-这份拆解怎么读.md
+  s_e4da6d22e77178::t_3b33950be86853 191
+  s_e4da6d22e77178::t_6f38a6464a66ce 10-12
+  s_e4da6d22e77178::t_2101580e364fa6 7-9
+  s_e4da6d22e77178::t_587bf36387d696 13-15,188-190
+  s_a8307333930c46::t_62c2e0c7004747 1-6,16-187
+docs/claude-code/index.md
+  s_e264f521bd700c::t_9004790bbeb2d7 51
+docs/codex/F4-源码与官方入口.md
+  s_e264f521bd700c::t_5c1c06ff68f891 12
+  s_e264f521bd700c::t_1cbd36a365e4ca 31-53
+  s_e264f521bd700c::t_ba77e9799a5085 1-11,13-30,54-162
+.vitepress/config.mts
+  s_a8307333930c46::t_15f07b341204db 481-510,512-580
+  s_e264f521bd700c::t_1cbd36a365e4ca 511
+  s_a8307333930c46::t_633fe9b1e290c9 265
+.vitepress/theme/data/content-meta.ts
+  s_a8307333930c46::t_64818c9115bb5f 17-18
+  s_a8307333930c46::t_29cb9b716b88b1 2
+docs/reading-map.md
+  s_e264f521bd700c::t_ac9aa28daef2f7 36,270-289
+  s_e264f521bd700c::t_b9d1be1705d771 290
+package.json
+  s_a2e7f2c66d1a46::t_ae589598461398 9,12
+docs/codex/术语表.md
+  s_e264f521bd700c::t_1cbd36a365e4ca 1-91
+docs/codex/A2-一次任务的生命周期.md
+  s_e4da6d22e77178::t_25a403cc4ae27b 51
+  s_e4da6d22e77178::t_547713c0626578 184
+  s_e4da6d22e77178::t_ae52528498a721 10-14
+  s_e4da6d22e77178::t_d5f76209546f18 7-9
+  s_e4da6d22e77178::t_5ded761aaabf20 15-17,48-50
+  s_e4da6d22e77178::t_544e23f54bb837 52-54,181-183
+  s_a8307333930c46::t_28a7c156bbdc43 1-6,18-47,55-180
+docs/codex/index.md
+  s_e264f521bd700c::t_69e81850fbf745 47-61,76-77,175-181
+  s_e264f521bd700c::t_1cbd36a365e4ca 1-46,62-75,78-174
+docs/new-claude/index.md
+  s_e264f521bd700c::t_93c72bce4acf85 19
+docs/codex/F1-分层对照表.md
+  s_e264f521bd700c::t_1cbd36a365e4ca 1-65
+docs/hermes-agent/index.md
+  s_e264f521bd700c::t_d947b211743293 54
+docs/codex/F3-周末最小切片.md
+  s_e264f521bd700c::t_1cbd36a365e4ca 1-106
+docs/codex/B1-主循环与事件总线.md
+  s_a8307333930c46::t_62822828b33bd0 1-210
+docs/codex/B2-工具系统.md
+  s_a8307333930c46::t_7ad908b0cb9783 1-150
+docs/codex/B3-沙箱审批与ExecPolicy.md
+  s_a8307333930c46::t_141a98c7c60ffc 1-165
+docs/codex/B4-上下文装配与压缩.md
+  s_a8307333930c46::t_c41f7019c189a9 1-124
+docs/codex/B5-配置鉴权与持久化.md
+  s_a8307333930c46::t_525dd505da38ab 1-150
+docs/codex/B6-执行环境与exec-server.md
+  s_a8307333930c46::t_1a0ac24153e957 1-131
+docs/codex/C1-AGENTS项目说明书.md
+  s_e264f521bd700c::t_8c175a1f48f75f 1-109
+docs/codex/C2-Memories跨会话记忆.md
+  s_a8307333930c46::t_bc858990f1c026 1-113
+docs/codex/C3-Chronicle与Computer-History.md
+  s_a8307333930c46::t_8a2f6f129aa8fe 1-105
+docs/codex/C4-Personality语气.md
+  s_a8307333930c46::t_24886e4e8eeb3d 1-86
+docs/codex/C5-Plan与Goal.md
+  s_a8307333930c46::t_a02c3a83d92346 1-106
+docs/codex/D1-Skills.md
+  s_a8307333930c46::t_51a83d0306819b 1-124
+docs/codex/D2-Plugins.md
+  s_a8307333930c46::t_aca51553215137 1-140
+docs/codex/D3-MCP与Apps.md
+  s_a8307333930c46::t_8437ae1f3e75fc 1-101
+docs/codex/D4-Hooks.md
+  s_a8307333930c46::t_cf67e075c863f9 1-117
+docs/codex/E1-多前端.md
+  s_a8307333930c46::t_dcf66997252009 1-109
+docs/codex/E11-Codex-Security.md
+  s_a8307333930c46::t_0aa87208a707bd 1-62
+docs/codex/E2-Worktrees与Local-environments.md
+  s_a8307333930c46::t_115ccfc9414517 1-93
+docs/codex/E3-Cloud与Remote.md
+  s_a8307333930c46::t_bd741956fca965 1-94
+docs/codex/E4-Computer-Use.md
+  s_a8307333930c46::t_4d21d8e1e45e8b 1-94
+docs/codex/E5-感知通道.md
+  s_a8307333930c46::t_1f929f78bb0890 1-106
+docs/codex/E6-Review与Git.md
+  s_a8307333930c46::t_4990346f360b91 1-92
+docs/codex/E7-Automations.md
+  s_a8307333930c46::t_89c049cce47d32 1-79
+docs/codex/E8-Pets宠物.md
+  s_a8307333930c46::t_868b38fa208419 1-77
+docs/codex/E9-IDE与桌面特有UX.md
+  s_a8307333930c46::t_0fc2b1da2afc3c 1-75
+docs/codex/G1-推理栈与Responses客户端.md
+  s_a8307333930c46::t_af77d0738a39d2 1-70
+docs/codex/G2-会话持久化与Thread-Store.md
+  s_a8307333930c46::t_c935c1cf10884e 1-70
+docs/codex/G3-App-server与Daemon.md
+  s_a8307333930c46::t_319068027a2616 1-89
+docs/codex/G4-Feature-Flags.md
+  s_a8307333930c46::t_9c95d6fce6984c 1-77
+docs/codex/G5-协作模式.md
+  s_a8307333930c46::t_41bc35b44376f8 1-68
+docs/codex/G6-Network-Proxy.md
+  s_a8307333930c46::t_dfe39dc37728d9 1-78
+docs/codex/附录A-Guardian评审员Session.md
+  s_a8307333930c46::t_27963c5a2704fc 1-71
+docs/codex/附录B-unified_exec长进程.md
+  s_a8307333930c46::t_c981a832629dc0 1-103
+docs/codex/附录C-远程compact-v2.md
+  s_a8307333930c46::t_5ba66dbb704c01 1-84
+docs/codex/附录D-code-mode.md
+  s_a8307333930c46::t_6491b984152949 1-79
+docs/codex/附录E-apply-patch文法.md
+  s_a8307333930c46::t_c54371ce9ef727 1-93
+docs/codex/附录F-一枪采样解剖.md
+  s_a8307333930c46::t_06b97827780fa9 1-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.6.23",
+  "base_commit_sha": "d144c7a4d5db9ad750af929abd3cb9c6e49a00b5",
+  "prompts": {},
+  "sessions": {
+    "s_a2e7f2c66d1a46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09e56-04fd-7cb2-9a09-09c5f31d18e5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    },
+    "s_a8307333930c46": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "59baa056-fd99-4c31-98b4-7c7419c15fa9",
+        "model": "grok-4.6"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    },
+    "s_e264f521bd700c": {
+      "agent_id": {
+        "tool": "grok",
+        "id": "01a09e33-8fdb-7120-a269-176344ec8034",
+        "model": "grok-4.6"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    },
+    "s_e4da6d22e77178": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "10ec80b4-f463-467d-94b1-9e331ae2ced2",
+        "model": "grok-4.5"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    }
+  }
+}
