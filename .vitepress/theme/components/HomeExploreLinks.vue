@@ -45,6 +45,7 @@ const seriesLinks = [
   { href: '/new-claude/', title: 'Claude Code 源码业务流', desc: '逐层拆解核心业务链路与执行流' },
   { href: '/hermes-agent/', title: 'Hermes Agent 拆解', desc: '真实商业 Agent 产品的工程实现分析' },
   { href: '/deepseek-harness/', title: 'DeepSeek Harness 拆解', desc: '可替换能力边界、事件日志与启动时组合' },
+  { href: '/codex/', title: 'Codex 源码拆解', desc: '41 章拆解 OpenAI Codex harness 与可抄工程分层' },
   { href: '/enterprise-agent/', title: '从零设计企业 Agent', desc: '以 IMS Copilot 为主线拆解企业 Agent 落地路径' },
 ]
 </script>

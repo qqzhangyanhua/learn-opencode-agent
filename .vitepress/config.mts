@@ -262,6 +262,7 @@ export default withMermaid(defineConfig({
           { text: 'Claude Code 源码业务流', link: '/new-claude/' },
           { text: 'Hermes Agent 拆解', link: '/hermes-agent/' },
           { text: 'DeepSeek Harness 拆解', link: '/deepseek-harness/' },
+          { text: 'Codex 源码拆解', link: '/codex/' },
           { text: '从零设计企业 Agent', link: '/enterprise-agent/' },
         ],
       },
@@ -474,6 +475,106 @@ export default withMermaid(defineConfig({
             { text: '附录 D：Web 只消费会话事件', link: '/deepseek-harness/附录D-Web只消费会话事件' },
             { text: '附录 E：运行时不变量', link: '/deepseek-harness/附录E-运行时不变量' },
             { text: '附录 F：四种模式，一份预设', link: '/deepseek-harness/附录F-四种模式一份预设' },
+          ]
+        },
+      ],
+      '/codex/': [
+        { text: '← 返回首页', link: '/' },
+        { text: '课程介绍', link: '/codex/' },
+        { text: '术语表', link: '/codex/术语表' },
+        {
+          text: 'A. 地图',
+          collapsed: false,
+          items: [
+            { text: 'A0：这份拆解怎么读', link: '/codex/A0-这份拆解怎么读' },
+            { text: 'A1：产品家族', link: '/codex/A1-产品家族' },
+            { text: 'A2：一次任务的生命周期', link: '/codex/A2-一次任务的生命周期' },
+          ]
+        },
+        {
+          text: 'B. 内核（做 Agent 必抄）',
+          collapsed: false,
+          items: [
+            { text: 'B1：主循环与事件总线', link: '/codex/B1-主循环与事件总线' },
+            { text: 'B2：工具系统', link: '/codex/B2-工具系统' },
+            { text: 'B3：沙箱审批与 ExecPolicy', link: '/codex/B3-沙箱审批与ExecPolicy' },
+            { text: 'B4：上下文装配与压缩', link: '/codex/B4-上下文装配与压缩' },
+            { text: 'B5：配置鉴权与持久化', link: '/codex/B5-配置鉴权与持久化' },
+            { text: 'B6：执行环境与 exec-server', link: '/codex/B6-执行环境与exec-server' },
+            { text: 'B7：一枪采样与指令栈', link: '/codex/B7-一枪采样与指令栈' },
+          ]
+        },
+        {
+          text: 'C. 行为、记忆与个性化',
+          collapsed: false,
+          items: [
+            { text: 'C1：AGENTS.md 项目说明书', link: '/codex/C1-AGENTS项目说明书' },
+            { text: 'C2：Memories 跨会话记忆', link: '/codex/C2-Memories跨会话记忆' },
+            { text: 'C3：Chronicle 与 Computer History', link: '/codex/C3-Chronicle与Computer-History' },
+            { text: 'C4：Personality 语气', link: '/codex/C4-Personality语气' },
+            { text: 'C5：Plan 与 Goal', link: '/codex/C5-Plan与Goal' },
+          ]
+        },
+        {
+          text: 'D. 扩展层',
+          collapsed: false,
+          items: [
+            { text: 'D1：Skills', link: '/codex/D1-Skills' },
+            { text: 'D2：Plugins', link: '/codex/D2-Plugins' },
+            { text: 'D3：MCP 与 Apps', link: '/codex/D3-MCP与Apps' },
+            { text: 'D4：Hooks', link: '/codex/D4-Hooks' },
+            { text: 'D5：Subagents', link: '/codex/D5-Subagents' },
+          ]
+        },
+        {
+          text: 'E. 产品表面',
+          collapsed: true,
+          items: [
+            { text: 'E1：多前端', link: '/codex/E1-多前端' },
+            { text: 'E2：Worktrees 与 Local environments', link: '/codex/E2-Worktrees与Local-environments' },
+            { text: 'E3：Cloud 与 Remote', link: '/codex/E3-Cloud与Remote' },
+            { text: 'E4：Computer Use', link: '/codex/E4-Computer-Use' },
+            { text: 'E5：感知通道', link: '/codex/E5-感知通道' },
+            { text: 'E6：Review 与 Git', link: '/codex/E6-Review与Git' },
+            { text: 'E7：Automations', link: '/codex/E7-Automations' },
+            { text: 'E8：Pets 宠物', link: '/codex/E8-Pets宠物' },
+            { text: 'E9：IDE 与桌面特有 UX', link: '/codex/E9-IDE与桌面特有UX' },
+            { text: 'E10：TUI slash 命令总表', link: '/codex/E10-TUI-slash命令总表' },
+            { text: 'E11：Codex Security', link: '/codex/E11-Codex-Security' },
+          ]
+        },
+        {
+          text: 'G. 抄 harness 绕不开的层',
+          collapsed: true,
+          items: [
+            { text: 'G1：推理栈与 Responses 客户端', link: '/codex/G1-推理栈与Responses客户端' },
+            { text: 'G2：会话持久化与 Thread Store', link: '/codex/G2-会话持久化与Thread-Store' },
+            { text: 'G3：App-server 与 Daemon', link: '/codex/G3-App-server与Daemon' },
+            { text: 'G4：Feature Flags', link: '/codex/G4-Feature-Flags' },
+            { text: 'G5：协作模式', link: '/codex/G5-协作模式' },
+            { text: 'G6：Network Proxy', link: '/codex/G6-Network-Proxy' },
+          ]
+        },
+        {
+          text: 'F. 收束',
+          collapsed: false,
+          items: [
+            { text: 'F1：分层对照表', link: '/codex/F1-分层对照表' },
+            { text: 'F2：可抄清单与反模式', link: '/codex/F2-可抄清单与反模式' },
+            { text: 'F3：周末最小切片', link: '/codex/F3-周末最小切片' },
+            { text: 'F4：源码与官方入口', link: '/codex/F4-源码与官方入口' },
+          ]
+        },
+        {
+          text: '附录',
+          collapsed: true,
+          items: [
+            { text: '附录 A：Guardian 评审员 Session', link: '/codex/附录A-Guardian评审员Session' },
+            { text: '附录 B：unified_exec 长进程', link: '/codex/附录B-unified_exec长进程' },
+            { text: '附录 C：远程 compact-v2', link: '/codex/附录C-远程compact-v2' },
+            { text: '附录 D：code-mode', link: '/codex/附录D-code-mode' },
+            { text: '附录 E：apply_patch 文法', link: '/codex/附录E-apply-patch文法' },
+            { text: '附录 F：一枪采样解剖', link: '/codex/附录F-一枪采样解剖' },
           ]
         },
       ],

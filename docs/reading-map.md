@@ -33,6 +33,7 @@ description: "全书阅读地图：推荐顺序、章节关系与三条主线对
 - [智能体选型](/agent-selection/) - 如果你正在判断 Agent 框架、LangGraph、RAG 和搜索工具
 - [企业 Agent 落地线](/enterprise-agent/) - 如果你想把 Agent 从 Demo 推到企业内部真实系统
 - [DeepSeek Harness 拆解](/deepseek-harness/) - 如果你想看一套把循环、工具、会话和产品形态拆开的真实 harness
+- [Codex 源码拆解](/codex/) - 如果你想看一套把主循环、沙箱、上下文和可抄切片拆开的 OpenAI harness
 
 ## 核心概念快速定位
 
@@ -265,6 +266,27 @@ Agent 的核心执行流程：
 6. [第12章：先抄这五层](/deepseek-harness/11-先抄这五层)
 
 这条线的目标，是看懂“可替换的能力边界”，而不是再抄一个 while 循环。
+
+### 路线 H：从最小循环走向可审批的 Codex harness
+
+适合：
+
+- 已经写过最小 Agent 循环，想看一套把审批、沙箱、事件总线和多前端拆开的真实 coding agent harness
+- 关心「模型看见的」和「机器执行的」为什么必须分开
+- 希望对照 Hermes / DeepSeek / OpenCode 看另一套 Rust 实现
+
+建议顺序：
+
+1. [Codex 源码拆解：课程介绍](/codex/)
+2. [A0：这份拆解怎么读](/codex/A0-这份拆解怎么读)
+3. [A2：一次任务的生命周期](/codex/A2-一次任务的生命周期)
+4. [B1：主循环与事件总线](/codex/B1-主循环与事件总线)
+5. [B2：工具系统](/codex/B2-工具系统)
+6. [B3：沙箱审批与 ExecPolicy](/codex/B3-沙箱审批与ExecPolicy)
+7. [F2：可抄清单与反模式](/codex/F2-可抄清单与反模式)
+8. [F3：周末最小切片](/codex/F3-周末最小切片)
+
+这条线的目标，是看懂「可审批、可恢复、可从 rollout 重建」的 harness，而不是再抄一个 while 循环。
 
 ## 章节依赖关系
 

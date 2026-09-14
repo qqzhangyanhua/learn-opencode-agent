@@ -55,7 +55,7 @@ AI Agent 这个词被滥用了。这一章帮你建立一个清晰的定义：Ag
 ### 跨线入口
 
 - 想立刻动手：做 [P1 最小 Agent](/practice/p01-minimal-agent/)，把工具调用闭环跑通。
-- 想用案例校准概念：读 [Claude Code 第 1 章](/claude-code/chapter01)（概念边界）或 [Hermes 第 0 章](/hermes-agent/00-先别急着看代码-你到底在学什么是Agent)（学习目标校准）。
+- 想用案例校准概念：读 [Claude Code 第 1 章](/claude-code/chapter01)（概念边界）、[Hermes 第 0 章](/hermes-agent/00-先别急着看代码-你到底在学什么是Agent)（学习目标校准），或 [Codex A0](/codex/A0-这份拆解怎么读)（harness 边界）。
 - 组件怎么拆：下一章 [Agent 核心组件](/01-agent-basics/)。
 
 ### 必看入口

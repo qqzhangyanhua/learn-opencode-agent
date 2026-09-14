@@ -46,6 +46,12 @@ const series = [
     href: '/deepseek-harness/',
   },
   {
+    label: 'OpenAI Codex 拆解',
+    title: 'Codex 源码电子书',
+    desc: '41 章按工程分层拆 Codex harness：主循环、沙箱、上下文与可抄切片',
+    href: '/codex/',
+  },
+  {
     label: '企业 Agent 实战',
     title: '从零设计企业 Agent',
     desc: '以 IMS AI Copilot 为主线，拆解企业 Agent 的约束、能力与生产化',

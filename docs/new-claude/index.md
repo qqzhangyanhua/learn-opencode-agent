@@ -16,6 +16,7 @@ description: "Claude Code 源码业务流：按入口启动、query 主循环、
 - OpenCode MCP 主着陆：[MCP 协议集成](/06-mcp-integration/)
 - 动手：[P1](/practice/p01-minimal-agent/) · [P14 MCP](/practice/p14-mcp/)
 - 判断力并行：[Claude Code 架构思维](/claude-code/)
+- Codex 对照：[Codex 源码拆解](/codex/)
 
 ## 这套书解决什么问题
 

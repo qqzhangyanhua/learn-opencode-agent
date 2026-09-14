@@ -51,6 +51,7 @@ roleDescription: 想通过真实 Agent 源码建立运行时工程直觉的开�
 - 动手：[P1](/practice/p01-minimal-agent/) / [P10 ReAct](/practice/p10-react-loop/)
 - 判断力专栏：[Claude Code 架构思维](/claude-code/)
 - Harness 对照：[DeepSeek Harness 拆解](/deepseek-harness/)
+- Codex 对照：[Codex 源码拆解](/codex/)
 
 ## 本书特点
 

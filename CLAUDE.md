@@ -96,6 +96,7 @@ docs/book/
   - `docs/claude-code/`（Claude Code 架构思维）：扁平 `chapterNN.md`（01-20，5 大主线分组）+ `index.md` + `reading-guide.md`；`_archive/` 是旧版插件向章节（chapter01-15），被 `check-learning-metadata.mjs` 跳过且未进侧边栏，但 `config.mts` 未设 `srcExclude`，注意勿在正文链接到它。
   - `docs/hermes-agent/`（Hermes Agent 拆解）：描述式中文文件名，主干 `00`-`11`（共 12 章）+ 附录 `附录A`~`附录AE`（26 篇，编号有跳号），侧边栏按「Prompt/工具/记忆会话/运行时/扩展」主题分组。
   - `docs/deepseek-harness/`（DeepSeek Harness 拆解）：描述式中文文件名，主干 `00`-`11`（共 12 章）+ 附录 `附录A`~`附录E`（5 篇），侧边栏按「坐标系/插件与循环/日志与能力/世界与产品」分组。
+  - `docs/codex/`（Codex 源码拆解）：扁平 `A0`–`G6` + `F1`–`F4`（共 41 章）+ 附录 `附录A`~`附录F`（6 篇）+ `术语表.md`；侧边栏按「地图/内核/行为/扩展/产品表面/必抄层/收束」分组。目录里 G 在 F 前，是阅读职责不是字母序。
   - `docs/new-claude/`：按 `part-1`~`part-4` 分目录组织。
   - `docs/enterprise-agent/`：`eNN-*` 主线（e00-e17）+ 设计模板/蓝图/检查清单等辅助页。
 - 面试题：`docs/interview/`，含 `bagua/` 八卦分类子目录。
@@ -104,7 +105,7 @@ docs/book/
 ## Frontmatter 与内容约定
 
 - 学习元数据字段以 `scripts/check-learning-metadata.mjs` 为准：校验仅作用于「种子页」或已带 `contentType` 的页面。
-- 专栏（claude-code / hermes-agent / deepseek-harness 等）的**章节正文页通常只有 `title`/`description`**，完整学习元数据集中在专栏 `index.md`。新增专栏章节时按既有章节惯例处理，不必强加整套 learning frontmatter。
+- 专栏（claude-code / hermes-agent / deepseek-harness / codex 等）的**章节正文页通常只有 `title`/`description`**，完整学习元数据集中在专栏 `index.md`。新增专栏章节时按既有章节惯例处理，不必强加整套 learning frontmatter。
 - 带 frontmatter 的页面正文不要重复保留与 `title` 完全相同的 H1。
 - 内容链接相对于 VitePress `srcDir: docs`。
 - 每章顶部通常放 `<SourceSnapshotCard>`，章末可放 `<StarCTA>`。
@@ -172,6 +173,7 @@ docs/book/
 
 > 详细模块快照与覆盖率见 `.claude/index.json`；此处仅记关键结构变化。
 
+- **2026-09-14** - 接入 Codex 源码拆解专栏：`docs/codex/` 41 章主干（A–G + F）+ 附录 A–F + 术语表；`content-meta.ts` 增加 `codex` series；`config.mts` 导航/侧边栏、首页专栏卡与阅读地图路线 H 同步。
 - **2026-08-13** - 接入 DeepSeek Harness 专栏：`docs/deepseek-harness/` 12 章主干 + 附录 A-E；`content-meta.ts` 增加 `deepseek-harness` series；`config.mts` 导航/侧边栏、首页专栏卡与阅读地图路线 G 同步。
 - **2026-06-06** - `.claude/index.json` v4.2.0 断点续扫：深扫 claude-code（20 章 + _archive 旧稿）与 hermes-agent（12 主干 + 26 附录）两专区，补全各内容专区结构编目；增量补充「内容组织」专栏编号方案与「Frontmatter 约定」中专栏章节正文无 frontmatter 的事实。两专区结构与既有 frontmatter 约定、`config.mts` 侧边栏、校验脚本完全一致，未新建冗余模块文档。
 - **2026-06-06** - 增量更新：补充架构总览、模块结构图（Mermaid）与模块索引；动画实验室由 11 增至 18 个实验；新增 `practice-motion` 数据模块；生成 `components` / `data` / `scripts` 三个模块级 `CLAUDE.md`。

@@ -52,6 +52,7 @@ roleDescription: 想通过真实 Harness 源码看清可替换能力边界的开
 - 概念校准对照：[什么是 AI Agent](/00-what-is-ai-agent/)
 - 工具协议对照：[OpenCode 工具系统](/03-tool-system/)
 - Runtime 对照：[Hermes Agent 拆解](/hermes-agent/)
+- Codex 对照：[Codex 源码拆解](/codex/)
 - 判断力专栏：[Claude Code 架构思维](/claude-code/)
 - 动手：[P1](/practice/p01-minimal-agent/) / [P10 ReAct](/practice/p10-react-loop/)
 - 源码仓库：[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)

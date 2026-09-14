@@ -48,6 +48,7 @@ roleDescription: 想系统建立 Agent 工程判断力的开发者
 - 动手闭环：[P1 最小 Agent](/practice/p01-minimal-agent/)
 - 业务流对照：[Claude Code 源码业务流](/new-claude/)
 - Runtime 对照：[Hermes Agent 拆解](/hermes-agent/)
+- Codex 对照：[Codex 源码拆解](/codex/)
 
 ## 本书特点
 

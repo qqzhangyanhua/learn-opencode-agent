@@ -27,6 +27,7 @@
 | Claude Code 源码业务流 | `/new-claude/` | 从业务链路还原 Claude Code 执行流 |
 | Hermes Agent 拆解 | `/hermes-agent/` | 商业 Agent 产品工程拆解 |
 | DeepSeek Harness 拆解 | `/deepseek-harness/` | 可替换能力边界、事件日志与启动时组合 |
+| Codex 源码拆解 | `/codex/` | OpenAI Codex harness 41 章工程分层拆解 |
 | 从零设计企业 Agent | `/enterprise-agent/` | 以 IMS AI Copilot 为主线的企业 Agent 落地专栏 |
 
 ## 内容结构
@@ -43,6 +44,7 @@
 | Claude Code 源码业务流 | `docs/new-claude/` | 4 卷 14 章 + 附录 |
 | Hermes Agent 拆解 | `docs/hermes-agent/` | 主干章节 + A-Z 附录 |
 | DeepSeek Harness 拆解 | `docs/deepseek-harness/` | 12 章主干 + A-E 附录 |
+| Codex 源码拆解 | `docs/codex/` | 41 章（A–G + 附录）按工程分层拆 Codex harness |
 | 企业 Agent 专栏 | `docs/enterprise-agent/` | 18 章理论主线 + 落地工具包 |
 
 ## 本地开发
@@ -105,6 +107,7 @@ bun run build:strict
 │   ├── new-claude/              # Claude Code 源码业务流
 │   ├── hermes-agent/            # Hermes Agent 拆解
 │   ├── deepseek-harness/        # DeepSeek Harness 拆解
+│   ├── codex/                   # Codex 源码拆解
 │   ├── enterprise-agent/        # 企业 Agent 专栏
 │   ├── superpowers/             # Superpowers 相关计划与规范
 │   ├── 00-what-is-ai-agent/ ... # OpenCode 主线章节
