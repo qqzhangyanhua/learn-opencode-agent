@@ -59,17 +59,17 @@ graph TD
 
 ```mermaid
 sequenceDiagram
-    participant Loop as 默认循环实现
+    participant Impl as 默认循环实现
     participant Reg as Agent 注册表（接口层）
     participant Cons as 消费者（界面/钩子/自动化桥）
 
-    Loop->>Reg: 启动时登记自己为"工厂"
+    Impl->>Reg: 启动时登记自己为"工厂"
     Note over Reg: 槽位只能有一个实现<br/>第二次登记会被拒绝
     Cons->>Reg: 请求创建一个 Agent
-    Reg->>Loop: 委托给已登记的工厂
-    Loop->>Reg: 返回一个 Agent 实例
+    Reg->>Impl: 委托给已登记的工厂
+    Impl->>Reg: 返回一个 Agent 实例
     Reg->>Cons: 交出 Handle（只有实例引用 + 释放方法）
-    Note over Loop,Reg: 司机被卸载 → 工厂槽位自动清空
+    Note over Impl,Reg: 司机被卸载 → 工厂槽位自动清空
 ```
 
 调用方拿到的不是具体循环实现的实例，而是一份"句柄"，这份句柄只有两件东西：那个裸接口实例，和一个释放方法。句柄被定位成"消费者能力"——握着注册表里那个裸 Agent 的观察者，不是所有权凭证。谁有权真正拆掉这个 Agent、谁只能观察，是接口上的所有权划分，不是司机内部的礼貌约定。

@@ -21,9 +21,9 @@ B2 把工具推进了 Orchestrator。下一件错事是把 Orchestrator 理解�
 
 ```mermaid
 flowchart TB
-  call["模型想跑一条命令"] --> cap{"能力\nPermissionProfile 允许写/联网吗?"}
-  call --> ask{"同意\nAskForApproval 要不要问人?"}
-  call --> policy{"ExecPolicy\n这个前缀被 Forbidden 了吗?"}
+  cmd["模型想跑一条命令"] --> cap{"能力\nPermissionProfile 允许写/联网吗?"}
+  cmd --> ask{"同意\nAskForApproval 要不要问人?"}
+  cmd --> policy{"ExecPolicy\n这个前缀被 Forbidden 了吗?"}
   cap --> orch[Orchestrator 汇总三轴结果]
   ask --> orch
   policy --> orch

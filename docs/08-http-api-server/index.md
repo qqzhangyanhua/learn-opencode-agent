@@ -109,9 +109,9 @@ graph LR
 
     HTTP --> AUTH[认证中间件]
     AUTH --> ROUTER[路由分发]
-    ROUTER --> SESS[/session/*\n会话 API]
-    ROUTER --> PROV[/provider/*\n模型 API]
-    ROUTER --> WORK[/workspace/*\n工作区 API]
+    ROUTER --> SESS["/session/*\n会话 API"]
+    ROUTER --> PROV["/provider/*\n模型 API"]
+    ROUTER --> WORK["/workspace/*\n工作区 API"]
 
     SESS --> PROC[processor.ts]
     SESS --> SSE[SSE 事件流]

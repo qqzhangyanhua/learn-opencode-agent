@@ -65,11 +65,11 @@ flowchart TB
   end
 
   B -->|args 仅匹配| V
-  B -->|args[0] 匹配| DSP
+  B -->|"args[0] 匹配"| DSP
 
-  B -->|args[0] 命中| BR
-  B -->|args[0] == 'daemon'| DMN
-  B -->|args[0] in ps/logs/attach/kill 或包含 --bg| BG
+  B -->|"args[0] 命中"| BR
+  B -->|"args[0] == 'daemon'"| DMN
+  B -->|"args[0] in ps/logs/attach/kill 或包含 --bg"| BG
 
   B -->|均未命中| EI --> M --> R --> I --> UI
 ```

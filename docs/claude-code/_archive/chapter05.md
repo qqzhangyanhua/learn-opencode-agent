@@ -108,12 +108,12 @@ git worktree remove /path/to/worktree
 ```mermaid
 graph TD
     A[开始开发] --> B{需要推送?}
-    B -->|否| C[/commit]
-    B -->|是| D[/commit-push-pr]
+    B -->|否| C["/commit"]
+    B -->|是| D["/commit-push-pr"]
     C --> E[继续开发]
     D --> F[等待审查]
     F --> G[合并 PR]
-    G --> H[/clean_gone]
+    G --> H["/clean_gone"]
     H --> A
 
     style C fill:#90EE90
@@ -502,10 +502,10 @@ git branch -D feature/new
 ```mermaid
 graph TD
     A[开始清理] --> B[列出所有分支]
-    B --> C{有 [gone] 分支?}
+    B --> C{"有 [gone] 分支?"}
     C -->|否| D[无需清理]
     C -->|是| E[列出 worktree]
-    E --> F[遍历 [gone] 分支]
+    E --> F["遍历 [gone] 分支"]
     F --> G{有 worktree?}
     G -->|是| H[删除 worktree]
     G -->|否| I[删除分支]
