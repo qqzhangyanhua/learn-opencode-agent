@@ -354,7 +354,7 @@ flowchart TD
     D -->|tool-calls| E[解析工具调用\n获取 name + args]
     E --> F{权限检查}
     F -->|拒绝| G[返回权限错误\n加入 messages]
-    F -->|允许| H[执行工具\ntool.execute\(args\)]
+    F -->|允许| H["执行工具\ntool.execute(args)"]
     H --> I[获取工具结果]
     I --> J[将结果加入 messages\nrole: tool]
     J --> C

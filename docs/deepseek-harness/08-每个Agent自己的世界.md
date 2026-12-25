@@ -42,8 +42,8 @@ graph TD
     end
     A[Agent A 实例] -.钥匙.-> ScopeA
     B[Agent B 实例] -.钥匙.-> ScopeB
-    A --> 可见的世界A[全局 + A 自己那层]
-    B --> 可见的世界B[全局 + B 自己那层]
+    A --> WorldA[全局 + A 自己那层]
+    B --> WorldB[全局 + B 自己那层]
 
     style ScopeA fill:#234,stroke:#89f,color:#fff
     style ScopeB fill:#234,stroke:#89f,color:#fff

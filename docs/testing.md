@@ -5,6 +5,7 @@
 - `bun run build:strict`: full release gate from `package.json`; it runs all configured `check:*` scripts and `bun run build`.
 - `bun run typecheck`: TypeScript check for `.vitepress/`.
 - `bun run check:content`: document structure and required metadata.
+- `bun run check:mermaid`: every Mermaid diagram in the Markdown parses ([mermaid-lint](https://github.com/jasonworden/mermaid-lint)).
 - `bun run check:practice`: practice entry pages and scripts.
 - `bun run check:learning-metadata`: learning content metadata.
 - `bun run check:learning-paths`: learning path configuration.

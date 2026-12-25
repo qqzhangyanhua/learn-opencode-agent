@@ -109,7 +109,7 @@ const stream = LLM.stream({ model, messages, tools, system })
 
 ```mermaid
 graph TB
-    SESSION[session/processor.ts] -->|Provider.getModel()| LAYER[Provider 抽象层]
+    SESSION[session/processor.ts] -->|"Provider.getModel()"| LAYER[Provider 抽象层]
 
     LAYER --> AI_SDK[Vercel AI SDK]
 
